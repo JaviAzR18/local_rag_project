@@ -1,0 +1,22 @@
+# FastAPI & server
+fastapi==0.115.6
+uvicorn==0.34.0
+python-multipart==0.0.20
+
+# LangChain
+langchain==0.3.14
+langchain-community==0.3.14
+langchain-huggingface==0.1.2
+langchain-chroma>=0.2.2
+
+# Embeddings
+sentence-transformers==3.3.1
+
+# Vector store
+chromadb
+
+# Document loaders
+pypdf==5.1.0
+
+# LLM (Ollama)
+langchain-ollama==0.3.0

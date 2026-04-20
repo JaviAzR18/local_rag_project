@@ -1,0 +1,27 @@
+# Virtual environment
+venv/
+
+# Python cache
+**/__pycache__/
+**/*.py[cod]
+**/*$py.class
+
+# Vector store (local database)
+backend/chroma_db/
+
+# Uploaded documents (don't commit personal docs)
+backend/docs/*
+!backend/docs/.gitkeep
+
+# IDEs and editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
